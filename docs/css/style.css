@@ -152,15 +152,16 @@ h1{
 
 /* 凡例 */
 .timetable .legends th {
+  text-align: left;
   border: none;
   background-color: #ffffff;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   height: 16px;
 }
 
 .timetable .legends td {
   border: none;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   height: 16px;
 }
 
