@@ -17,7 +17,7 @@ h1{
   display: flex;
   justify-content: space-between; /* 左と右に分ける */
   align-items: center;            /* 上下の中心をそろえる */
-  padding: 16px 24px;
+  padding: 1px 10%;
 }
 
 .logo img {
