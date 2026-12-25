@@ -1,9 +1,6 @@
 import html
 import json
-from itertools import groupby
 from pathlib import Path
-from jinja2 import Environment, FileSystemLoader
-from datetime import date
 
 # 時刻表データファイルの一覧を取得
 def correct_data_files(subfolders,index_info):
@@ -72,8 +69,8 @@ def get_station_pulldown(index_info, depth=1):
 
     for line_name,station_list in line_dict.items():
         pd_html += ("<tr>\n\t<td><b>"+line_name+"</b></td>\n\t<td>\n")
-        for staion in station_list:
-            pd_html += staion
+        for station in station_list:
+            pd_html += station
         pd_html +=("\t</td>\n</tr>\n")
     pd_html += ("</tbody>\n</table>\n")
 

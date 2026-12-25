@@ -3,8 +3,6 @@ import html
 import json
 from itertools import groupby
 from pathlib import Path
-from jinja2 import Environment, FileSystemLoader
-from datetime import date
 
 ### station の各年の時刻表をまとめて更新
 def write_page(station, pd_sta, dict_station):

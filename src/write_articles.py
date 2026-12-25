@@ -1,4 +1,3 @@
-from itertools import groupby
 from pathlib import Path
 import markdown
 from jinja2 import Environment, FileSystemLoader
@@ -9,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 ROOT = BASE_DIR.parent
 BLOG_DATA_DIR = ROOT / "articles"
-INFO_DATA_DIR = ROOT / "informations"
+INFO_DATA_DIR = ROOT / "information"
 BLOG_DIR = ROOT / "docs" / "blog"
 INFO_DIR = ROOT / "docs" / "info"
 env = Environment(
@@ -62,7 +61,7 @@ def articles_update(DIR_IN, DIR_OUT):
         )
     return articles
 
-
+## path のjsonファイルを読み込んで辞書を返す
 def load_article(path):
     #print(path)
     """Markdownファイルからメタデータと本文を読み込む。"""
@@ -96,7 +95,7 @@ def load_article(path):
 
     body_source = parts[2].strip()
     body = markdown.markdown(body_source)
-    if ("informations" in str(path)):
+    if ("information" in str(path)):
         return {
             "title": title,
             "date": date_text,

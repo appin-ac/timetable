@@ -27,19 +27,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
-### ファイルの置かれているフォルダをカレントディレクトリに
-# BASE_DIR = Path(__file__).resolve().parent
-
-
-# ROOT = BASE_DIR.parent
-# BLOG_DATA_DIR = ROOT / "articles"
-# INFO_DATA_DIR = ROOT / "informations"
-# BLOG_DIR = ROOT / "docs" / "blog"
-# INFO_DIR = ROOT / "docs" / "info"
-# env = Environment(
-#     loader=FileSystemLoader(ROOT/"src"),
-#     autoescape=True,
-# )
