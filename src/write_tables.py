@@ -13,7 +13,7 @@ def write_page(station, pd_sta, dict_station):
     ]
     
     # テンプレート読み込み
-    with open("template.html", "r", encoding="utf-8") as f:
+    with open("template_timetable.html", "r", encoding="utf-8") as f:
         template = f.read()
     pd_year = '<div style="text-align: center;">\n<select onchange="if(this.value) location.href=this.value;">\n<option value="">他の年の時刻表を見る</option>\n'
 
@@ -33,10 +33,13 @@ def write_page(station, pd_sta, dict_station):
 
     # 時刻表作成
     for year in excel_files:
-        css_name ="<link href=\"../css/style.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"
+        css_name = "<link href=\"../css/common.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">\n"
+                
         if "ひなた" in year:
-            css_name="<link href=\"../css/style_hinata.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"
-
+            css_name+="<link href=\"../css/style_hinata.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"
+        else :
+            css_name +="<link href=\"../css/style_timetable.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"
+                    
         html_codes = (
             get_head(station, year, dict_station[year])
             + pd_year
