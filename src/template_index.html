@@ -56,6 +56,32 @@
     <main>
         <div class="main_contents">
 
+
+            <div class="item">
+                <h1>宮崎県内路線図</h1>
+                <img src="img/map_simple.svg" alt="宮崎県内路線図" width="100%">
+            </div>
+
+            <div class="item">
+                <h1>宮崎県内主要駅時刻表</h1>
+                <p>1991年以降の約5年ごとのデータを閲覧できます。
+                </p>
+                {{ pulldown_main | safe }}
+
+
+                {{ all_timetable_link | safe}}
+
+                <br>
+                <h1>特急の紹介</h1>
+
+                <br>
+                <h1>車両の紹介</h1>
+            </div>
+
+
+        </div>
+        <div class="main_contents">
+
             <div class="item">
                 <h1>ブログ</h1>
                 {% if articles %} <ul class="article-list">
@@ -67,6 +93,7 @@
                 {% else %} <p>記事はまだありません。</p>
                 {% endif %}
             </div>
+
 
             <div class="item">
                 <h1>おしらせ</h1>
@@ -81,17 +108,6 @@
                 {% endif %}
             </div>
 
-        </div>
-        <div class="main_contents">
-            <div class="item">
-                <h1>宮崎県内主要駅時刻表</h1>
-                <p>1991年以降の約5年ごとのデータを閲覧できます。
-                </p>
-                {{ pulldown_main | safe }}
-
-
-                {{ all_timetable_link | safe}}
-            </div>
             <div class="item">
                 <h1>リンク集</h1>
                 <p>
@@ -101,17 +117,7 @@
                 </p>
 
             </div>
-            <!-- <div class="item">
-            <h1>ペンシルパズル</h1>
-            <p>
-                パズルを作って <a href="https://puzsq.logicpuzzle.app/?author=4819">Puzzle Square JP</a> に投稿しています。
-                <br>
-                『スラローム』を解いてみよう。
-            </p>
-            <iframe src="https://puzz.link/p?slalom/d/6/6/81413161331a3141139i4333h41/30" width="100%" height="600" title ="スラロームの問題"
-                style="border: 1px solid #ccc; max-width: 100%;" loading="lazy">
-            </iframe>
-        </div> -->
+
         </div>
         <hr>
         <a href="#index_head">ページの上部へ移動する</a>
