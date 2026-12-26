@@ -33,12 +33,11 @@ def write_page(station, pd_sta, dict_station):
 
     # 時刻表作成
     for year in excel_files:
-        css_name = "<link href=\"../css/common.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">\n"
-                
+        css_name = "<link href=\"../css/common.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">\n<link href=\"../css/style_timetable.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"      
         if "ひなた" in year:
             css_name+="<link href=\"../css/style_hinata.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"
-        else :
-            css_name +="<link href=\"../css/style_timetable.css\" rel=\"stylesheet\" type=\"text/css\" media=\"all\">"
+        
+            
                     
         html_codes = (
             get_head(station, year, dict_station[year])
@@ -119,7 +118,7 @@ def get_table(station, year, book_dict):
 
     ## 凡例のテーブル
     table_codes += (
-        '<table class="legends"><thead><tr>\n<th  colspan="2">備考</th></tr>\n<tr><th colspan="2">'
+        '<table class="legends"><thead>\n<tr><th colspan="2">【凡例】'
     )
     for train_type in keys:
         if (kind_flag[train_type]>0):

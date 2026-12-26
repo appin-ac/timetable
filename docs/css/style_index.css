@@ -1,8 +1,8 @@
 h1 {
     display: block;
     font-size: 1.5em;
-    margin-block-start: 0.83em;
-    margin-block-end: 0.83em;
+    margin-block-start: 0.4em;
+    margin-block-end: 0.4em;
     margin-inline-start: 0px;
     margin-inline-end: 0px;
     font-weight: bold;
@@ -13,7 +13,7 @@ h1 {
 .slideshow {
     width: 100%;
     /* height: min(600px, 31.25vw); */
-    min-height: 300px;
+    /* min-height: 300px; */
     overflow: hidden;
     position: relative;
 }
@@ -75,12 +75,12 @@ h1 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
+    margin: 0px 0px 10px 0px;
 }
 
 @media (max-width: 767px) {
     .main_contents {
-        grid-template-columns: 1fr;
-        margin: 20px 0%;
+        grid-template-columns: 1fr
     }
 }
 
@@ -89,6 +89,7 @@ h1 {
 .article-list {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 .article-list li {
