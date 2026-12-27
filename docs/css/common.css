@@ -5,6 +5,7 @@
     align-items: center;
     /* 上下の中心をそろえる */
     padding: 1px 10%;
+     background-color: #ffffff; 
 }
 
 @media (max-width: 767px) {
@@ -14,7 +15,7 @@
 }
 
 .logo img {
-    height: 50px;
+    height: 60px;
 }
 
 .nav {

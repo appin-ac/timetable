@@ -30,7 +30,8 @@ def blog_info_update(pulldown_part, all_list):
     html = index_template.render(
         pulldown_main=pulldown_part,
         articles=articles,
-        info_articles=info_articles, all_timetable_link=all_list
+        info_articles=info_articles
+        # , all_timetable_link=all_list
     )
     output_path = ROOT / "docs" / "index.html"
     output_path.write_text(html, encoding="utf-8")
