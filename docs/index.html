@@ -5,8 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ひなた鉄道資料館</title>
+
+    <!-- CSS JS -->
     <link href="./css/common.css" rel="stylesheet" type="text/css" media="all">
     <link href="./css/style_index.css" rel="stylesheet" type="text/css" media="all">
+    <script src="./js/index.js" defer></script>
+
     <!-- OGP -->
     <meta property="og:title" content="ひなた鉄道資料館">
     <meta property="og:description" content="時刻表を中心に、宮崎県内の鉄道に関する情報をまとめたサイトです。">
@@ -34,19 +38,16 @@
         <a href="./blog/20261025.html">
             <div class="slides">
                 <picture>
-                    <img src="./img/main_head_3_s.jpg" alt="ヘッダー画像の紹介">
+                    <img src="./img/main_head_1_n.jpg" alt="ヘッダー画像の紹介">
                 </picture>
                 <picture>
-                    <img src="./img/main_head_6_s.jpg" alt="ヘッダー画像の紹介">
+                    <img src="./img/main_head_2_n.jpg" alt="ヘッダー画像の紹介">
                 </picture>
                 <picture>
-                    <img src="./img/main_head_2_s.jpg" alt="ヘッダー画像の紹介">
+                    <img src="./img/main_head_3_n.jpg" alt="ヘッダー画像の紹介">
                 </picture>
                 <picture>
-                    <img src="./img/main_head_3_s.jpg" alt="ヘッダー画像の紹介">
-                </picture>
-                <picture>
-                    <img src="./img/main_head_6_s.jpg" alt="ヘッダー画像の紹介">
+                    <img src="./img/main_head_1_n.jpg" alt="ヘッダー画像の紹介">
                 </picture>
             </div>
         </a>
@@ -54,18 +55,27 @@
 
     <main>
         <div class="main_contents">
-
-
             <div class="item">
-                <h1>宮崎県内路線図</h1>
-                <img src="img/map_simple.svg" alt="宮崎県内路線図" width="100%">
-            </div>
+                <div class="tab-container">
+                    <!-- タブ -->
+                    <div class="tab-buttons">
+                        <button class="tab-button active" data-tab="morning">
+                            時刻表
+                        </button>
+                        <button class="tab-button" data-tab="noon">
+                            特急紹介
+                        </button>
+                        <button class="tab-button" data-tab="night">
+                            公共交通で<br>観光
+                        </button>
+                    </div>
 
-            <div class="item">
-                <h1>宮崎県内主要駅時刻表</h1>
-                <p>1991年以降の約5年ごとのデータを閲覧できます。
-                </p>
-                <table class="sta_link_list">
+                    <!-- コンテンツ -->
+                    <div class="tab-content active" id="morning">
+                        <h1>宮崎県内主要駅時刻表</h1>
+                        <p>1991年以降の約5年ごとのデータを閲覧できます。
+                        </p>
+                        <table class="sta_link_list">
 <tbody>
 <tr>
 	<td><b>日豊本線</b></td>
@@ -97,16 +107,24 @@
 </tbody>
 </table>
 
+                    </div>
 
+                    <div class="tab-content" id="noon">
+                        <h3>特急の紹介</h3>
+                        <p>昼におすすめの観光スポット</p>
+                    </div>
 
-                <br>
-                <h1>特急の紹介</h1>
-
-                <br>
-                <h1>車両の紹介</h1>
+                    <div class="tab-content" id="night">
+                        <h3>公共交通で観光</h3>
+                        <p>夜におすすめの観光スポット</p>
+                    </div>
+                </div>
             </div>
 
-
+            <div class="item">
+                <h1>宮崎県内路線図</h1>
+                <img src="img/map_simple.svg" alt="宮崎県内路線図" width="100%">
+            </div>
         </div>
         <div class="main_contents">
 

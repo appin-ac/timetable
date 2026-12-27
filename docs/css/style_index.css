@@ -11,11 +11,18 @@ h1 {
 
 /* スライドショー */
 .slideshow {
-    width: 100%;
+    width: 80%;
+    margin: 0 auto;
     /* height: min(600px, 31.25vw); */
     /* min-height: 300px; */
     overflow: hidden;
     position: relative;
+}
+
+@media (max-width: 767px) {
+    .slideshow {
+        width: 100%;
+    }
 }
 
 .slides {
@@ -83,6 +90,45 @@ h1 {
         grid-template-columns: 1fr
     }
 }
+
+/* 選択タブ */
+
+.tab-buttons {
+    display: flex;
+    /* border-bottom: 2px solid #ddd; */
+}
+
+.tab-button {
+    font-weight: bold;
+    flex: 1;
+    padding: 2px 12px;
+    margin: 0px 1px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.tab-button.active {
+    background: #5BBEE5;
+    color: white;
+}
+
+.tab-button:hover {
+    opacity: 0.8;
+}
+
+.tab-content {
+    display: none;
+    padding: 20px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+
 
 /* ブログ記事一覧 */
 
