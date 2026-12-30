@@ -68,15 +68,35 @@
                     特急紹介
                 </button>
                 <button class="tab-button" data-tab="sightseeing">
-                    電車旅・バス旅
+                    電車旅/<br>バス旅
                 </button>
             </div>
 
             <!-- コンテンツ -->
             <div class="tab-content active" id="maps">
                 <h1>宮崎県内路線図</h1>
-                <img src="img/map_simple.svg" alt="宮崎県内路線図" width="80%">
+                <div class="tab-buttons2">
+                    <button class="tab-button2 active" data-tab="map1">
+                        鉄道＆観光地マップ
+                    </button>
+                    <button class="tab-button2" data-tab="map2">
+                        詳細路線図
+                    </button>
+                </div>
 
+                <div class="tab-content2 active" id="map1">
+
+                    <img src="img/map_simple.svg" alt="宮崎県内鉄道観光地マップ" class="railmap">
+                    <a href="./img/map_simple.svg">新しいタブで開く</a>
+                </div>
+                <div class="tab-content2" id="map2">
+                    <img src="img/map_all.svg" alt="宮崎県内詳細路線図" class="railmap">
+                    <a href="./img/map_all.svg">新しいタブで開く</a>
+
+                </div>
+                <p>
+                    ※肥薩線は令和2年7月豪雨の影響で、八代～吉松間が不通となっています。
+                </p>
             </div>
 
             <div class="tab-content" id="timetables">

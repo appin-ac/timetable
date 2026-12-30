@@ -8,7 +8,7 @@
      background-color: #ffffff; 
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
     .header {
         padding: 1px 10px;
     }
@@ -16,6 +16,12 @@
 
 .logo img {
     height: 60px;
+}
+
+@media (max-width: 767px) {
+.logo img {
+    height: 40px;
+}
 }
 
 .nav {
@@ -48,7 +54,8 @@ main {
     margin: 5px 10%;
 }
 
-@media (max-width: 767px) {
+
+@media (max-width: 1023px) {
     main {
         margin: 5px 10px;
     }

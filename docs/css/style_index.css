@@ -1,12 +1,15 @@
 h1 {
     display: block;
+    text-align: center;
     font-size: 1.5em;
-    margin-block-start: 0.4em;
+    /* margin-block-start: 0.4em; */
     margin-block-end: 0.4em;
     margin-inline-start: 0px;
     margin-inline-end: 0px;
     font-weight: bold;
     unicode-bidi: isolate;
+    border-bottom: 3px solid #cfcfcf;
+    padding-bottom: 5px;
 }
 
 /* スライドショー */
@@ -19,7 +22,7 @@ h1 {
     position: relative;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
     .slideshow {
         width: 100%;
     }
@@ -126,7 +129,7 @@ h1 {
     .tab-button {
         font-weight: bold;
         flex: 1;
-        padding: 2px 12px;
+        padding: 2px 4px;
         margin: 0px 1px;
         border: none;
         background: #eee;
@@ -136,7 +139,7 @@ h1 {
     }
 
     .tab-button.active {
-        background: #5BBEE5;
+        background: #e5945b;
         color: white;
     }
 
@@ -146,13 +149,68 @@ h1 {
 
     .tab-content {
         display: none;
-        padding: 20px;
+        /* padding: 20px; */
     }
 
     .tab-content.active {
         display: block;
     }
 
+}
+
+/* 地図 */
+
+  .tab-container2 {
+        column-count: 1;
+    }
+
+    .tab-buttons2 {
+        display: flex;
+        /* border-bottom: 2px solid #ddd; */
+    }
+
+    .tab-button2 {
+        font-weight: bold;
+        flex: 1;
+        padding: 8px 4px;
+        margin: 0px 1px;
+        border: none;
+        background: #eee;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.2s;
+    }
+
+    .tab-button2.active {
+        background: #4abe73;
+        color: white;
+    }
+
+    .tab-button2:hover {
+        opacity: 0.8;
+    }
+
+    .tab-content2 {
+        display: none;
+        /* padding: 20px; */
+    }
+
+    .tab-content2.active {
+        display: block;
+    }
+
+.railmap {
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+
+@media (max-width: 767px) {
+    .map {
+        width: 100%;
+    }
 }
 
 /* ブログ記事一覧 */
@@ -197,6 +255,13 @@ article time {
     width: min(100%, 600px);
     border-collapse: collapse;
     /* 枠線を1本線にする */
+}
+
+@media (max-width: 767px) {
+    .sta_link_list {
+        font-size: 0.9rem;
+        line-height: 1.8rem;
+    }
 }
 
 .sta_link_list th,

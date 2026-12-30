@@ -16,3 +16,22 @@ buttons.forEach(button => {
         document.getElementById(target).classList.add("active");
     });
 });
+
+const buttons2 = document.querySelectorAll(".tab-button2");
+const contents2 = document.querySelectorAll(".tab-content2");
+
+buttons2.forEach(button2 => {
+    button2.addEventListener("click", () => {
+
+        // すべての選択状態を解除
+        buttons2.forEach(b => b.classList.remove("active"));
+        contents2.forEach(c => c.classList.remove("active"));
+
+        // クリックされたタブを選択
+        button2.classList.add("active");
+
+        // 対応するコンテンツを表示
+        const target2 = button2.dataset.tab;
+        document.getElementById(target2).classList.add("active");
+    });
+});
