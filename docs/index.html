@@ -54,28 +54,36 @@
     </div>
 
     <main>
-        <div class="main_contents">
-            <div class="item">
-                <div class="tab-container">
-                    <!-- タブ -->
-                    <div class="tab-buttons">
-                        <button class="tab-button active" data-tab="morning">
-                            時刻表
-                        </button>
-                        <button class="tab-button" data-tab="noon">
-                            特急紹介
-                        </button>
-                        <button class="tab-button" data-tab="night">
-                            公共交通で<br>観光
-                        </button>
-                    </div>
 
-                    <!-- コンテンツ -->
-                    <div class="tab-content active" id="morning">
-                        <h1>宮崎県内主要駅時刻表</h1>
-                        <p>1991年以降の約5年ごとのデータを閲覧できます。
-                        </p>
-                        <table class="sta_link_list">
+        <div class="tab-container">
+            <!-- タブ -->
+            <div class="tab-buttons">
+                <button class="tab-button active" data-tab="maps">
+                    マップ
+                </button>
+                <button class="tab-button" data-tab="timetables">
+                    時刻表
+                </button>
+                <button class="tab-button" data-tab="express">
+                    特急紹介
+                </button>
+                <button class="tab-button" data-tab="sightseeing">
+                    電車旅・バス旅
+                </button>
+            </div>
+
+            <!-- コンテンツ -->
+            <div class="tab-content active" id="maps">
+                <h1>宮崎県内路線図</h1>
+                <img src="img/map_simple.svg" alt="宮崎県内路線図" width="80%">
+
+            </div>
+
+            <div class="tab-content" id="timetables">
+                <h1>宮崎県内主要駅時刻表</h1>
+                <p>1991年以降の約5年ごとのデータを閲覧できます。
+                </p>
+                <table class="sta_link_list">
 <tbody>
 <tr>
 	<td><b>日豊本線</b></td>
@@ -107,25 +115,19 @@
 </tbody>
 </table>
 
-                    </div>
-
-                    <div class="tab-content" id="noon">
-                        <h3>特急の紹介</h3>
-                        <p>昼におすすめの観光スポット</p>
-                    </div>
-
-                    <div class="tab-content" id="night">
-                        <h3>公共交通で観光</h3>
-                        <p>夜におすすめの観光スポット</p>
-                    </div>
-                </div>
             </div>
 
-            <div class="item">
-                <h1>宮崎県内路線図</h1>
-                <img src="img/map_simple.svg" alt="宮崎県内路線図" width="100%">
+            <div class="tab-content" id="express">
+                <h1>特急の紹介</h1>
+                <p>県内を走行する特急列車の情報を紹介します。</p>
+            </div>
+
+            <div class="tab-content" id="sightseeing">
+                <h1>公共交通で観光</h1>
+                <p>鉄道やバスで県内の観光地へ行く方法を紹介します。</p>
             </div>
         </div>
+
         <div class="main_contents">
 
             <div class="item">
