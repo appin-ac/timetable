@@ -220,10 +220,14 @@ h1 {
     }
 }
 
+#railmap_simple {
+    width: 100%;
+    display: block;
+    touch-action: none;
+}
 
 #railmap_all {
     width: 100%;
-    /* height: 600px; */
     display: block;
     touch-action: none;
 }
@@ -295,13 +299,14 @@ article time {
 }
 
 .timetable_link {
-  display: inline-block;
-  padding: 12px 28px;
-  margin: 4px;
-  color: #ff6600;
-  text-decoration: none;
-  font-weight: bold;
-  border: 2px solid #ff6600;
-  border-radius: 8px; /* 角丸四角形 */
-  transition: background-color 0.2s ease;
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 4px;
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #ff6600;
+    border-radius: 8px;
+    /* 角丸四角形 */
+    transition: background-color 0.2s ease;
 }
