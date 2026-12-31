@@ -223,12 +223,14 @@ h1 {
 #railmap_simple {
     width: 100%;
     display: block;
+    overflow: hidden;
     touch-action: none;
 }
 
 #railmap_all {
     width: 100%;
     display: block;
+    overflow: hidden;
     touch-action: none;
 }
 
@@ -287,7 +289,7 @@ article time {
 .sta_link_list td {
     border: 1px solid #ccc;
     /* 枠線の太さと色 */
-    padding: 8px;
+    padding: 4px;
     /* セル内の余白 */
     text-align: left;
     /* 文字位置（left/center/right） */
@@ -300,7 +302,8 @@ article time {
 
 .timetable_link {
     display: inline-block;
-    padding: 12px 28px;
+    padding: 8px;
+    width: 90%;
     margin: 4px;
     color: #ff6600;
     text-decoration: none;
@@ -309,4 +312,27 @@ article time {
     border-radius: 8px;
     /* 角丸四角形 */
     transition: background-color 0.2s ease;
+}
+
+.express_link_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* 均等な2列 */
+    gap: 16px;
+    /* 列・行の余白 */
+}
+
+.express_link {
+    display: inline-block;
+    /* width: 40%; */
+    padding: 8px;
+    margin: 4px;
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #ff6600;
+    border-radius: 8px;
+    /* 角丸四角形 */
+    transition: background-color 0.2s ease;
+    text-align: center;
 }
