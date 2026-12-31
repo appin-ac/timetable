@@ -58,7 +58,7 @@ def get_station_pulldown(index_info, depth=1):
 
         page_link =  (
             '\t\t<a href="'
-            + "." * depth + "./" + station + "/" + latest_year  + '.html">'
+            + "." * depth + "./" + station + "/" + latest_year  + '.html" class="timetable_link">'
             + dict["station_name"] + " "
             + ("（" + dict["direction_sub"] + "）" if dict["direction_sub"] != "" else "")
             + dict["direction_main"]

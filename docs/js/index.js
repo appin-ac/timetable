@@ -36,15 +36,19 @@ buttons2.forEach(button2 => {
     });
 });
 
-const map = document.getElementById("railmap_all");
+const maps = ["railmap_simple", "railmap_all"];
 
-map.addEventListener("load", () => {
-    svgPanZoom(map, {
-        zoomEnabled: true,
-        controlIconsEnabled: true,
-        fit: true,
-        center: true,
-        minZoom: 0.5,
-        maxZoom: 10
+maps.forEach(id => {
+    const map = document.getElementById(id);
+
+    map.addEventListener("load", () => {
+        svgPanZoom(map, {
+            zoomEnabled: true,
+            controlIconsEnabled: true,
+            fit: true,
+            center: true,
+            minZoom: 0.5,
+            maxZoom: 10
+        });
     });
 });

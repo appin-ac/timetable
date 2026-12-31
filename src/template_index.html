@@ -78,7 +78,7 @@
                 <h1>宮崎県内路線図</h1>
                 <div class="tab-buttons2">
                     <button class="tab-button2 active" data-tab="map1">
-                        鉄道＆観光地マップ
+                        観光地＆路線マップ
                     </button>
                     <button class="tab-button2" data-tab="map2">
                         詳細路線図
@@ -86,8 +86,9 @@
                 </div>
 
                 <div class="tab-content2 active" id="map1">
-
-                    <img src="img/map_simple.svg" alt="宮崎県内鉄道観光地マップ" class="railmap">
+                    <object id="railmap_simple" type="image/svg+xml" data="img/map_simple.svg">
+                    </object>
+                    <!-- <img src="img/map_simple.svg" alt="宮崎県内鉄道観光地マップ" class="railmap"> -->
                     <a href="./img/map_simple.svg">新しいタブで開く</a>
                     <p>
                         ※肥薩線は令和2年7月豪雨の影響で、八代～吉松間が不通となっています。
@@ -116,6 +117,11 @@
             <div class="tab-content" id="express">
                 <h1>特急の紹介</h1>
                 <p>県内を走行する特急列車の情報を紹介します。</p>
+                <a href="./blog/nichirin-seagaia.html" class="timetable_link"> 特急にちりんシーガイア </a>
+                <a href="./blog/nichirin.html" class="timetable_link"> 特急にちりん </a>
+                <a href="./blog/hyuga.html" class="timetable_link"> 特急ひゅうが </a>
+                <a href="./blog/kirishima.html" class="timetable_link"> 特急きりしま </a>
+                <a href="./blog/umisachi-yamasachi.html" class="timetable_link"> 特急海幸山幸 </a>
             </div>
 
             <div class="tab-content" id="sightseeing">
