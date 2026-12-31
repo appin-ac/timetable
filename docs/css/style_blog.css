@@ -1,10 +1,35 @@
+ul li {
+    margin-bottom: 0.5em;
+    /* 各項目の間隔 */
+    line-height: 1.6;
+    /* 折り返したときの行間 */
+}
+
 .article-body img {
-    max-width: 100%;
+    max-width: 50%;
     height: auto;
 }
 
-
+@media (max-width: 767px) {
+    .article-body img {
+        max-width: 100%;
+        height: auto;
+    }
+}
 
 time {
     color: #666;
+}
+
+.youtube {
+    width: 50%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+}
+
+@media (max-width: 767px) {
+    .youtube {
+        width: 100%;
+    }
 }
