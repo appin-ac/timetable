@@ -35,3 +35,16 @@ buttons2.forEach(button2 => {
         document.getElementById(target2).classList.add("active");
     });
 });
+
+const map = document.getElementById("railmap_all");
+
+map.addEventListener("load", () => {
+    svgPanZoom(map, {
+        zoomEnabled: true,
+        controlIconsEnabled: true,
+        fit: true,
+        center: true,
+        minZoom: 0.5,
+        maxZoom: 10
+    });
+});

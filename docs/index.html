@@ -9,6 +9,7 @@
     <!-- CSS JS -->
     <link href="./css/common.css" rel="stylesheet" type="text/css" media="all">
     <link href="./css/style_index.css" rel="stylesheet" type="text/css" media="all">
+    <script src="https://cdn.jsdelivr.net/npm/svg-pan-zoom@3.6.2/dist/svg-pan-zoom.min.js"></script>
     <script src="./js/index.js" defer></script>
 
     <!-- OGP -->
@@ -90,7 +91,9 @@
                     <a href="./img/map_simple.svg">新しいタブで開く</a>
                 </div>
                 <div class="tab-content2" id="map2">
-                    <img src="img/map_all.svg" alt="宮崎県内詳細路線図" class="railmap">
+                    <object id="railmap_all" type="image/svg+xml" data="img/map_all.svg">
+                    </object>
+                    <!-- <img src="img/map_all.svg" alt="宮崎県内詳細路線図" class="railmap"> -->
                     <a href="./img/map_all.svg">新しいタブで開く</a>
 
                 </div>

@@ -139,7 +139,7 @@ h1 {
     }
 
     .tab-button.active {
-        background: #e5945b;
+        background: #332c8d;
         color: white;
     }
 
@@ -160,44 +160,44 @@ h1 {
 
 /* 地図 */
 
-  .tab-container2 {
-        column-count: 1;
-    }
+.tab-container2 {
+    column-count: 1;
+}
 
-    .tab-buttons2 {
-        display: flex;
-        /* border-bottom: 2px solid #ddd; */
-    }
+.tab-buttons2 {
+    display: flex;
+    /* border-bottom: 2px solid #ddd; */
+}
 
-    .tab-button2 {
-        font-weight: bold;
-        flex: 1;
-        padding: 8px 4px;
-        margin: 0px 1px;
-        border: none;
-        background: #eee;
-        cursor: pointer;
-        font-size: 16px;
-        transition: 0.2s;
-    }
+.tab-button2 {
+    font-weight: bold;
+    flex: 1;
+    padding: 8px 4px;
+    margin: 0px 1px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
 
-    .tab-button2.active {
-        background: #4abe73;
-        color: white;
-    }
+.tab-button2.active {
+    background: #5d5d5d;
+    color: white;
+}
 
-    .tab-button2:hover {
-        opacity: 0.8;
-    }
+.tab-button2:hover {
+    opacity: 0.8;
+}
 
-    .tab-content2 {
-        display: none;
-        /* padding: 20px; */
-    }
+.tab-content2 {
+    display: none;
+    /* padding: 20px; */
+}
 
-    .tab-content2.active {
-        display: block;
-    }
+.tab-content2.active {
+    display: block;
+}
 
 .railmap {
     display: block;
@@ -208,9 +208,20 @@ h1 {
 
 
 @media (max-width: 767px) {
+    .railmap {
+        width: 100%;
+    }
+
     .map {
         width: 100%;
     }
+}
+
+
+#railmap_all {
+    width: 100%;
+    height: 600px;
+    display: block;
 }
 
 /* ブログ記事一覧 */
