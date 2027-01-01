@@ -130,12 +130,14 @@ h1 {
         font-weight: bold;
         flex: 1;
         padding: 2px 4px;
-        margin: 0px 1px;
+        margin: 0px 2px;
         border: none;
         background: #eee;
         cursor: pointer;
-        font-size: 16px;
+        border-radius: 10px 10px 0 0;
+        font-size: 13px;
         transition: 0.2s;
+
     }
 
     .tab-button.active {
@@ -166,7 +168,8 @@ h1 {
 
 .tab-buttons2 {
 
-    border: 1px solid #ddd;
+    margin: 10px 0px 0px 0px;
+    /* border: 1px solid #ddd; */
     display: flex;
     /* border-bottom: 2px solid #ddd; */
 }
@@ -175,16 +178,21 @@ h1 {
     font-weight: bold;
     flex: 1;
     padding: 8px 4px;
-    /* margin: 0px 1px; */
+    margin: 4px;
     border: none;
     background: #eee;
     cursor: pointer;
-    font-size: 16px;
+    border-radius: 18px;
+    /* 角丸四角形 */
+    transition: background-color 0.2s ease;
+    font-size: 13px;
     transition: 0.2s;
 }
 
+
+
 .tab-button2.active {
-    background: #5d5d5d;
+    background: #4b4b4b;
     color: white;
 }
 
@@ -219,23 +227,21 @@ h1 {
         width: 100%;
     }
 }
+
 /* .map-container {
     touch-action: none;
 } */
 
-#railmap_simple {
+#railmap_simple,
+#railmap_all {
     width: 100%;
+    max-height: 900px;
     display: block;
     overflow: hidden;
     touch-action: none;
 }
 
-#railmap_all {
-    width: 100%;
-    display: block;
-    overflow: hidden;
-    touch-action: none;
-}
+
 
 /* ブログ記事一覧 */
 
@@ -275,15 +281,17 @@ article time {
 
 /* 駅リスト（時刻表） */
 
+
 .sta_link_list {
     width: min(100%, 600px);
+    margin: 0 auto;
     border-collapse: collapse;
     /* 枠線を1本線にする */
 }
 
 @media (max-width: 767px) {
     .sta_link_list {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
         line-height: 1.8rem;
     }
 }
@@ -294,7 +302,7 @@ article time {
     /* 枠線の太さと色 */
     padding: 4px;
     /* セル内の余白 */
-    text-align: left;
+    text-align: center;
     /* 文字位置（left/center/right） */
 }
 
@@ -305,9 +313,9 @@ article time {
 
 .timetable_link {
     display: inline-block;
-    padding: 8px;
-    width: 90%;
-    margin: 4px;
+    padding: 6px 4px;
+    width: 95%;
+    margin: 8px 2px;
     color: #ff6600;
     text-decoration: none;
     font-weight: bold;
@@ -338,4 +346,10 @@ article time {
     /* 角丸四角形 */
     transition: background-color 0.2s ease;
     text-align: center;
+}
+
+@media (max-width: 767px) {
+    .express_link {
+        font-size: 13px;
+    }
 }
