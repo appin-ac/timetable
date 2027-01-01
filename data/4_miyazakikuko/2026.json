@@ -1,0 +1,11 @@
+{
+    "line_name": "宮崎空港線",
+    "station_name": "宮崎空港駅",
+    "direction": {
+        "main": "田吉・南宮崎方面",
+        "sub": "上り"
+    },
+    "revision_date": "2026年3月14日",
+    "ledgends":{
+    }
+}
