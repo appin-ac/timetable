@@ -48,7 +48,11 @@ maps.forEach(id => {
             fit: true,
             center: true,
             minZoom: 0.5,
-            maxZoom: 10
+            maxZoom: 10,        
+            // タッチ操作を有効化
+            mouseEvents: true,
+            preventMouseEventsDefault: true
+
         });
     });
 });

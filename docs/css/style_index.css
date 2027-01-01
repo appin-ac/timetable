@@ -219,6 +219,9 @@ h1 {
         width: 100%;
     }
 }
+.map-container {
+    touch-action: none;
+}
 
 #railmap_simple {
     width: 100%;
